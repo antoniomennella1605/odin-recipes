@@ -1,1 +1,1 @@
-# odin-recipes
+Piccolo test per The Odin Project
